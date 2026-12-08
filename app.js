@@ -28,7 +28,7 @@ async function callApi(endpoint) {
     setStatus("เชื่อมต่อไม่สำเร็จ (ตรวจสอบ URL ใน config.js)", "error");
   }
 }
-
+//สวัสดี
 document.getElementById("btnCheckin").addEventListener("click", () => {
   const q = `?studentId=${encodeURIComponent(STUDENT_CONFIG.studentId)}&name=${encodeURIComponent(STUDENT_CONFIG.studentName)}`;
   callApi(`/${q}`);
